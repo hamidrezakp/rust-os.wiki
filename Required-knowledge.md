@@ -1,0 +1,1 @@
+TODO: List all materials we red about `bare metal`, `X86`, `Assembly`, `C`, `Rust` and so on, you get the idea ;).
